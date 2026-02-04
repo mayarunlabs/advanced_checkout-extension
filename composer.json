@@ -1,0 +1,26 @@
+{
+    "name": "mayarun/advanced_checkout-extension",
+    "type": "streams-addon",
+    "description": "An advanced checkout extension for the checkouts module.",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Nurul Amin Muhit",
+            "homepage": "https://muhit.me",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/mayarunlabs/advanced_checkout-extension/issues",
+        "source": "https://github.com/mayarunlabs/advanced_checkout-extension",
+        "docs": "https://github.com/mayarunlabs/advanced_checkout-extension"
+    },
+    "require": {
+        "anomaly/checkouts-module": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mayarun\\AdvancedCheckoutExtension\\": "src/"
+        }
+    }
+}
